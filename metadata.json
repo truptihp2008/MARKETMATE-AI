@@ -1,0 +1,6 @@
+{
+  "name": "MarketMate AI",
+  "description": "Friendly AI ad maker and shop helper for local shopkeepers and small vendors.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
